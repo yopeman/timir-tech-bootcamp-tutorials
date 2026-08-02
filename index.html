@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo list</title>
+</head>
+<body>
+    <h1>Todo list</h1>
+    <h2>Tasks</h2>
+    <div id="tasks"></div>
+
+    <hr>
+    <button onclick="filterTasks('all-tasks')">All tasks</button>
+    <button onclick="filterTasks('pending-tasks')">Pending Tasks</button>
+    <button onclick="filterTasks('completed-tasks')">Completed Tasks</button>
+    <button onclick="filterTasks('higher-priority-tasks')">Higher Priority Tasks</button>
+    <button onclick="filterTasks('medium-priority-tasks')">Medium Priority Tasks</button>
+    <button onclick="filterTasks('lower-priority-tasks')">Lower Priority Tasks</button>
+    <hr>
+
+    <input type="text" id="input-textfield" placeholder="Add new task">
+    <select id="priority-option">
+        <option value="high">High</option>
+        <option value="medium">Medium</option>
+        <option value="low">Low</option>
+    </select>
+    <button id="add-btn">Add</button>
+</body>
+<script src="./todolist.js"></script>
+</html>

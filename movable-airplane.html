@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced DOM manipulation</title>
+</head>
+<body>
+    <div id="main" style="border: solid; width: 100%; height: 96vh;">
+        <p id="info">(0,0)</p>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqQyIXJJxcCRqBLzlJ7ckwIK0s3TQJScKVc24OuBM1lQ&s" alt="Ethiopian airline" id="floating-figure" style="width: 100px; position: absolute;">
+    </div>
+</body>
+<script>
+    const mainDiv = document.getElementById('main')
+    const info = document.getElementById('info')
+    const floatingFigure = document.getElementById('floating-figure')
+
+    console.log(floatingFigure);
+    
+
+    mainDiv.addEventListener('mousemove', function (event) {
+        info.textContent = `(${event.clientX}, ${event.clientY})`
+        floatingFigure.style.marginTop = `${event.clientY - 100}px`
+        floatingFigure.style.marginLeft = `${event.clientX -  60}px`
+    })
+</script>
+</html>
