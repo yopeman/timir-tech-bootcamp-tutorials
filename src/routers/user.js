@@ -10,16 +10,16 @@ import { getUserPosts } from '../controllers/post.js'
 
 const router = express.Router()
 
-router.route('/users')
+router.route('/')
     .post(createUser)
     .get(getUsers)
 
-router.route('/users/:id')
+router.route('/:id')
     .get(getUser)
     .delete(deleteUser)
     .put(updateUser)
 
-router.route('/users/:authorId/posts')
+router.route('/:authorId/posts')
     .get(getUserPosts)
 
 export {router}

@@ -9,11 +9,11 @@ import {
 
 const router = express.Router()
 
-router.route('/posts')
+router.route('/')
     .post(createPost)
     .get(getPosts)
 
-router.route('/posts/:id')
+router.route('/:id')
     .put(updatePost)
     .get(getPost)
     .delete(deletePost)
